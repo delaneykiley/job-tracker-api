@@ -1,9 +1,6 @@
 spring:
-  datasource:
-    url: jdbc:postgresql://localhost:5432/jobtracker
-    username: postgres
-    password: postgres
-    driver-class-name: org.postgresql.Driver
+  POST http://localhost:8080/api/jobs
+  GET  http://localhost:8080/api/jobs
 
   jpa:
     hibernate:
